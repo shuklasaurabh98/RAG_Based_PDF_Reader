@@ -1,0 +1,14 @@
+# RAG PDF Agent - Dependencies
+# Python 3.10+
+ 
+# Google Gemini (new SDK)
+google-genai>=1.0.0
+ 
+# PDF parsing
+PyMuPDF>=1.24.0
+ 
+# Vector math
+numpy>=1.26.0
+ 
+# UI
+streamlit>=1.35.0
